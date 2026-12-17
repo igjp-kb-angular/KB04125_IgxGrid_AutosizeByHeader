@@ -1,4 +1,4 @@
-export const DATA: any[] = [{
+export const DATA: Record<string, string | number | boolean | Date | undefined | null>[] = [{
   ProductID: 1,
   ProductName: "Chai",
   SupplierID: 1,
